@@ -1,0 +1,918 @@
+.loading_sprite {
+    width: 160px;
+    height: 160px;
+    background-image: url('../images/loader-sprite.png');
+    z-index: 6;
+    text-align: center;
+    display: block;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: none;
+}
+.loading_sprite span{
+    text-align: center;
+    font-family: MyriadPro-Bold;
+    font-size: 22px;
+    line-height: 21px;
+    letter-spacing:1px;
+    position: relative;
+    top: 140px;
+    white-space: nowrap;
+    width: 300px;
+    left: -70px;
+    display: block
+}
+
+.manage_schedule header {
+    margin-bottom: 30px;
+    position: relative;
+}
+.manage_schedule header h2{
+    float:left;
+    font-size: 30px;
+}
+
+.manage_schedule header div{
+    position: absolute;
+    right: 0px;
+    top:-10px;
+}
+.manage_schedule .manage_schedule_link,
+.manage_schedule .manage_patients_link,
+.manage_schedule .manage_atypes_link{
+    font-size: 11px;
+    font-weight: normal;
+    font-family: sans-serif;
+    position: relative;
+    float:right;
+    clear:right;
+    margin-bottom: 5px;
+    top: -30px;
+}
+.add_icon.manage_patients_link,
+.add_icon.manage_atypes_link {
+    top: 0px;
+    left: 0px;
+    float: left;
+    cursor: pointer
+}
+.calendar_preview .fc-content table {
+    background-color: #DDD;
+}
+.calendar_preview .fc-day {
+    border-color: #CCC;
+    background-color: #F5F5F5;
+    cursor: pointer;
+}
+.calendar_preview .fc-day-header{
+    border-color: #CCC;
+    background-color: #EEE;   
+}
+.calendar_preview .fc-week:nth-child(2n) .fc-day:nth-child(2n+1){
+    background-color: #FFF;
+}
+.calendar_preview .fc-week:nth-child(2n+1) .fc-day:nth-child(2n){
+    background-color: #FFF;
+}
+.calendar_preview .fc-week:nth-child(1n) .fc-other-month:nth-child(1n){
+    background-color: #E0E0E0;   
+}
+.calendar_preview .fc-week:nth-child(1n) .fc-day:nth-child(1n).selected_date {
+    background-color: #9CF;
+}
+.calendar_preview .fc-week:nth-child(1n) .fc-day:nth-child(1n):hover{
+    background-color: rgba(51, 102, 204, 0.4)
+}
+.schedule_dialog{
+    background-color: rgba(255, 255, 255, 0.5);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    visibility: hidden;
+}
+.schedule_dialog header{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.schedule_dialog h2 {
+    float:left;
+}
+
+.schedule_dialog_content{
+    border-top: 0px;
+    z-index: 200;
+    background-color: #FAFAFA;
+    padding:2%;
+    width: 90%;
+    position: absolute;
+    left: 3%;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.8);
+    border-radius: 0px 0px 30px 30px;
+    top:-100%;
+}
+
+.schedule_table_wrapper{
+    width: 18%;
+    float:left;
+    position: relative;
+    margin: 0px 3.5%;
+}
+.schedule_table {
+    font-size: 13px;
+    margin-right:2%;    
+    border-collapse: collapse;
+    border: 1px solid #CCC;
+    height: 100%;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    cursor: default;
+}
+.schedule_table thead th{
+    border-right: 1px solid #CCC;
+    background: #F0F0F0;
+    width: 50%;
+
+    height: 23px;
+    font-size: 15px;
+}
+.schedule_table tbody tr.even{
+    background-color: #F0F0F0;
+}
+.schedule_table tbody tr.odd{
+    background-color: #FAFAFA;
+}
+.schedule_table tbody tr td:hover {
+    background-color: rgba(51, 102, 204, 0.4);
+    color:black;
+}
+.schedule_table .clear_time{
+    background-color: #FAFAFA;
+    border-top: 1px solid #DDD;
+}
+
+.schedule_table .clear_time.selected {
+    background-color: #9CF;   
+}
+.schedule_table tbody td {
+    height: 26px;
+    font-size: 15px;
+    text-align: center;
+    cursor: pointer;
+    border-right: 1px solid #CCC;
+    width: 50%;
+}
+
+.calendar_preview_wrapper{
+    width: 65%;
+    float:left;
+    position: relative;
+}
+
+.calendar_preview {
+    width: 100%;;
+}
+
+.fc-header-title h2 {
+    margin-top: 5px;
+}
+
+.calendar_preview .fc-grid .fc-event-time{
+    font-family: sans-serif;
+    font-size: 9px;
+}
+
+.calendar_preview .fc-content table {
+}
+
+.calendar_preview .selected_date {
+    background-color: #9CF;
+}
+.selected_time {
+    background-color: #9CF;   
+}
+
+
+.schedule_form_wrapper{
+    width: 28%;
+    float:left;
+    position: relative;
+    margin-right: 5%;
+}
+
+.schedule_dialog form {
+    float: left;
+    margin-bottom: 10px;
+    width: 50%;
+}
+
+.schedule_dialog form h3{
+    float:left;
+    font-size: 22px;
+}
+.schedule_dialog form > div{
+    float:left;
+    clear:both;
+    margin-bottom:15px;
+    position: relative;
+    width: 100%;
+}
+form div.half_input_wrapper{
+    width:45%;
+    float:left;
+    clear: none;
+}
+form div.half_input_wrapper{
+    width:50%;
+    float:left;
+    clear: none;
+}
+.schedule_dialog form input{
+    font-family: MyriadPro-Regular;
+    float: left;
+}
+
+.schedule_dialog form textarea{
+    float:left;
+    width:228px;
+    height: 88px;
+    box-shadow: none;
+    border-color:#AAA;
+}
+.text_input_wrapper input {
+    width: 84px;
+    padding: 2px;
+}
+.schedule_dialog form .select_wrapper label{
+    cursor:pointer;
+}
+.schedule_dialog form .select_wrapper select{
+    font-family: MyriadPro-Regular;
+    float: left;
+    width: 63%;
+    height: 25px;
+    margin-top:-1px;
+    cursor:pointer;
+}
+.schedule_dialog form .select_wrapper select:last-child{
+    width:69%;
+}       
+.schedule_dialog form .checkbox_wrapper {
+    float:left;
+    width: 30%;
+    clear:none;
+}
+.schedule_dialog form .checkbox_wrapper.first {
+    margin-left:25%;
+}
+.schedule_dialog form .checkbox_wrapper label{
+    text-align:left;
+    margin: -2px 0px 0px 5px;
+    cursor:pointer;
+}
+.schedule_dialog form .checkbox_wrapper input{
+    float: left;
+    cursor:pointer;
+}
+.schedule_dialog form input[type=submit],
+.schedule_dialog form input[type=button] {
+    width: 25%;
+    margin:0px 5% 0px 20%;
+    cursor:pointer;
+}
+.schedule_dialog form input[type=submit]:last-child,
+.schedule_dialog form input[type=button]:last-child {
+    width: 25%;
+    margin:0px 0px 0px 5%;
+}
+.schedule_dialog form input[type=submit][disabled=disabled],
+.schedule_dialog form input[type=button][disabled=disabled] {
+    cursor: default;
+}
+.schedule_dialog form label{
+    width: 80px;
+    display: block;
+    float: left;
+    text-align: right;
+    margin-right:5px;
+    margin-top: 1px;
+    cursor:pointer;
+}
+.schedule_dialog .ui-timepickr {
+    z-index: 100;
+    top: 22px;
+}
+.ui-timepickr-button span{
+    background-color: #DDD;
+}
+.minutes .ui-timepickr-button span{
+    background-color: #EEE;
+    cursor:pointer;
+}
+.ui-timepickr-button span:hover{
+    background-color: #9CF;
+}
+.time_input {
+    width: 60px;
+    text-align: center;
+    cursor:text;
+}
+
+/* generic tab css */
+.tabs_wrapper {
+    width:100%;
+}
+.tab_headers{
+    width:100%;
+}
+.tab_headers .tab_header {
+    float: left;
+    width: initial;
+    padding: 5px 10px ;
+    margin-bottom:0px;
+    cursor:pointer;
+}
+
+.tab_headers .tab_header *{
+    float: left
+}
+.tabs_wrapper .tab {
+    float: left;
+    display:none;
+    width: 100%;
+    margin:0px;
+    border-radius: 0px 0px 20px 20px;
+    height: 455px;
+    padding-top: 20px;
+}
+
+.tab.active{
+    display:block;
+}
+
+
+/* tab modification css */
+.tab_headers .tab_header{
+    font-size:14px;
+    border:1px solid #AAA;
+    border-radius: 0px 20px 0px 0px;
+    position: relative;
+    left:-5px;
+    top:1px;
+    background-color: #F0F0F0
+}
+.tab_headers .tab_header.active{
+    background-color: #F5F5F5;
+    z-index: 100;
+    border-bottom: 1px solid #F5F5F5;
+}
+.tab_headers .tab_header:nth-child(1){
+    left:0px;
+}
+.tab {
+    border:1px solid #AAA;
+    padding: 10px;
+    background-color: #F5F5F5;
+    height: 450px;
+}
+.fc-event-title {
+    font-size: 9px;
+    font-family: sans-serif;
+}
+.calendar_appointment_preview_event .fc-event-title,
+.calendar_workhour_preview_event .fc-event-title{
+    margin-left: 2px;
+}
+.fc-event {
+    cursor: pointer;
+    margin-bottom: 1px;
+    border: none;
+}
+.fc-view-basicWeek  .fc-event {
+    margin-top: 5px;
+}
+.fc-view-basicDay .fc-event {
+    margin-top: 5px;
+    padding-bottom:1px;
+}
+.fc-view-basicDay .fc-event-title {
+    font-size: 13px;
+    position: relative;
+    top: 1px;
+}
+.fc-view-basicDay .fc-event-inner {
+    margin-left: 5px;
+}
+
+.fc-view-basicDay .appointment_conflict .fc-event-inner {
+    margin-left: 8px;
+}
+.fc-view-basicDay .appointment_conflict {
+    background-position: 7px 4px;
+}
+.fc-view-basicDay .calendar_appointment_preview_event{
+    padding-bottom: 3px
+}
+.calendar_workhour_preview_event .fc-event-title, 
+.calendar_appointment_preview_event .fc-event-title {
+    font-family: sans-serif;
+    position: relative;
+    line-height: 18px;
+}
+.calendar_workhour_event.selected_date_event{
+    display:none;
+    width:0px !important;
+    height:0px !important;
+    margin: 0px;
+}
+.appointment_conflict {
+    background-image:url("../images/warning.png");
+    background-size: 14px;
+    background-repeat: no-repeat;
+    background-position: 2px 3px;
+    text-indent: 15px;
+}
+.appointment_conflict .fc-event-title{
+    position: relative;
+    top: 1px;
+}
+.workhours_form > div:last-child,
+.appointments_form > div:last-child{
+    text-align: center;
+    font-size: 14px;
+}
+
+.error_row {
+    color: red;
+    text-align: center;
+    font-size: 12px;
+    margin-top:-10px;
+}
+.required label{
+    font-weight: bold
+}
+.appointments_form .external_form_row{
+    display:none;
+}
+
+.qtip {
+    box-shadow: rgba(0,0,0,0.9) 0px 5px 20px;
+    border-radius: 20px 20px 20px 20px !important;
+    overflow: hidden;
+    z-index: 20000
+}
+.qtip-contentWrapper {
+    background: none !important;
+}
+.qtip-content {
+    padding: 20px!important;
+}
+.qtip-content .detail{
+    margin-bottom:5px;
+}
+.qtip-content .detail:last-child{
+    margin-bottom:0px;   
+}
+.qtip-content .detail_label{
+    width: 80px;
+    display: block;
+    float: left;
+    margin-right: 10px;
+    text-align: right
+}
+.delete_link{
+    background-image: url("../images/delete_icon.png");
+    background-size: 12px;
+    background-repeat: no-repeat;
+    background-position: 0px 1px;
+    padding-left: 15px;
+    margin-right: 15px;
+    float:right;
+}
+.manage_schedule #header #patient-lookup-bar{
+    display:none;
+}
+.manage_schedule #header{
+    height: auto;
+    margin-bottom: 20px;
+}
+.conflict_list{
+    list-style-type: none;
+    font-size: 13px;
+    line-height: 18px;
+    float: left;
+    margin-top: 1px;
+}
+
+.override_cell{
+    float:left;
+}
+
+.override_cell input{
+    margin-top: 5px;
+    width: auto;
+    margin-left: 10px;
+}
+form .override_cell label{
+    width: auto;
+    margin-left: 5px;
+    margin-top: 2px;    
+}
+
+
+.patients_dialog{
+    background-color: rgba(255, 255, 255, 0.5);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    visibility: hidden;
+}
+
+.patients_dialog_content{
+    z-index: 200;
+    background-color: #FAFAFA;
+    padding:2%;
+    position: absolute;
+    height: 80%;
+    width: 80%;
+    left: 8%;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.8);
+    border-radius: 0px 0px 30px 30px;
+    top:-100%
+}
+
+.patients_dialog_content header{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.patients_dialog_content h2 {
+    float:left;
+}
+.patients_list {
+    list-style-type: none;
+    border: 1px solid #CCC;
+    width: 27%;
+    height:93%;
+    margin-right: 2%;
+    display: block;
+    overflow: auto;
+    float:left;
+    background-color: #E5E5E5
+}
+.patient_row {
+    padding: 3% 5% 3% 3%;
+    width: 92%;
+    height: 19px;
+    background-color: #FFF;
+    clear: both;
+    cursor: default;
+    text-transform: capitalize;
+}
+.patient_row_template {
+    display:none;
+}
+.patient_row:nth-child(2n){
+    background-color: #F2F2F2
+}
+.patient_row:nth-child(1n).editing,
+.patient_row:nth-child(1n):hover{
+    background-color: #9CF   
+}
+.patient_row .patient_name {
+    float:left;
+    width: 63%;
+    overflow: hidden;
+    height: 20px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.patient_row a{
+    float:right;
+    margin-left:10px;
+    cursor: pointer
+}
+.patient_row .cancel_patient_link{
+    display: none;
+    margin-right: 17px
+}
+.patient_form {
+    float:left;
+    width:66%;
+    height:63%;
+    background-color: #EFEFEF;
+    padding: 15px 1% 5px 2%;
+    border: 1px solid #CCC;
+    position: relative;
+}
+
+.patient_form .loading_sprite {
+    top: 27%;
+    left: 40%;
+}
+.patient_form .loading_sprite span{
+    top: 160px;
+    font-size: 18px;
+}
+.patient_form section{
+    float: left;
+    width: 48%;
+}
+.patient_form section:last-child{
+    margin-left: 3%;
+}
+.patient_form h3{
+    margin-bottom: 10px
+}
+
+.patient_form label{
+    font-weight: normal;
+    font-size: 16px;
+    width: 30%;
+    margin-right: 3%;
+    margin-top: 10px;
+    text-align: right;
+    display: block;
+    float: left;
+}
+.patient_form div {
+    margin-bottom: 7px
+}
+.patient_form .text_input_wrapper input {
+    background: #FFF;
+    box-shadow: none;
+    border: 1px solid #AAA;
+    width: 56%;
+    float:left;
+    margin-right:5px;
+}
+.patient_form select {
+    min-width: 40px;
+    margin-right: 5px;
+    float:left;
+}
+
+.patient_form > div {
+    margin-top:20px;
+    float: left;
+    width: 100%;
+    text-align: center;
+}
+.patient_form button,
+.patient_form input[type='submit']{
+    padding: 5px;
+    margin: 5px;
+}
+.patient_form section input[type='submit']{
+    margin-left: 33%;
+}
+.patient_form section > div{
+    clear:both;
+}
+.patient_appointments_wrapper{
+    float:left;
+    width:66%;
+    background-color: #EFEFEF;
+    padding: 10px 1% 15px 2%;
+    border: 1px solid #CCC;
+    margin-top: 10px;
+    height: 19.5%;
+    position: relative;
+    overflow: auto;
+}
+.patient_appointments_wrapper h3{
+    margin-bottom: 10px
+}
+.patient_appointments_wrapper ul{
+    list-style-type: none
+}
+.patient_appointments_wrapper table{
+    width: auto;
+    max-width: 100%
+}
+.patient_appointments_wrapper table td{
+    vertical-align: top;
+    font-size: 13px;
+    padding-bottom: 10px;
+    width:135px;
+}
+
+.patient_appointments_wrapper h3:last-child {
+    display: none;
+}
+.patient_appointments_wrapper .loading_sprite {
+    position: absolute;
+    left: 44%;
+    top:0px;
+}
+
+.errors {
+    background-image:url("../images/warning.png");
+    background-size: 14px;
+    background-repeat: no-repeat;
+    background-position: 2%;
+    float:left;
+    padding: 7px 7px 6px;
+    margin:12px 0px 0px 0px;
+}
+.patient_form .cancel_button {
+    display: none
+}
+.empty{
+    font-style: italic;
+}
+.msgD_list_item.success{
+    color: green;
+}
+.msgD_list_item.error{
+    color: red;
+}
+
+
+
+.model_dialog{
+    background-color: rgba(255, 255, 255, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    visibility: hidden;
+}
+
+.model_dialog_content {
+    z-index: 200;
+    background-color: #FAFAFA;
+    padding:2%;
+    position: absolute;
+    height: 80%;
+    width: 80%;
+    left: 8%;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.8);
+    border-radius: 0px 0px 30px 30px;
+    top:-100%
+}
+
+.model_dialog_content header{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.model_dialog_content h2 {
+    float:left;
+}
+.model_list {
+    list-style-type: none;
+    border: 1px solid #CCC;
+    width: 27%;
+    height:93%;
+    margin-right: 2%;
+    display: block;
+    overflow: auto;
+    float:left;
+    background-color: #E5E5E5
+}
+.model_row {
+    padding: 3% 5% 3% 3%;
+    width: 92%;
+    height: 19px;
+    background-color: #FFF;
+    clear: both;
+    cursor: default;
+    text-transform: capitalize;
+}
+
+.model_row:nth-child(2n){
+    background-color: #F2F2F2
+}
+.model_row:nth-child(1n).editing,
+.model_row:nth-child(1n):hover{
+    background-color: #9CF   
+}
+.model_row_template {
+    display:none;
+}
+
+.model_form {
+    float:left;
+    width:66%;
+    height:63%;
+    background-color: #EFEFEF;
+    padding: 15px 1% 5px 2%;
+    border: 1px solid #CCC;
+    position: relative;
+}
+
+.model_name {
+    float:left;
+    overflow: hidden;
+    height: 20px;
+    width: 80%;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.model_name span{
+    color: #A00;
+    font-size: 10px;
+    position: relative;
+    top: -3px;
+}
+.atype_dialog .model_dialog_content{
+    width: 80%;
+    left: 7%;
+    height: 60%;
+    padding:3%;
+}
+.atype_dialog .model_list  {
+    width:55%;
+    height: 93%
+}
+.atype_dialog .model_form {
+    width: 38%;
+    height:88%;
+}
+.atype_dialog .delete_link {
+    margin-right: 0px;
+}
+.model_row a{
+    float:right;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.model_form h3{
+    margin-bottom: 10px
+}
+
+.model_form section{
+    float: left;
+    width: 100%;
+}
+
+.model_form .text_input_wrapper label{
+    font-weight: normal;
+    font-size: 16px;
+    width: 30%;
+    margin-right: 3%;
+    margin-top: 10px;
+    text-align: right;
+    display: block;
+    float: left;
+}
+.model_form .text_input_wrapper input {
+    background: #FFF;
+    box-shadow: none;
+    border: 1px solid #AAA;
+    width: 56%;
+    float:left;
+    margin-right:5px;
+}
+.model_form .checkbox_wrapper {
+    margin-top: 15px;
+}
+.model_form .checkbox_wrapper input {
+    margin-left: 32.5%;
+    float:left;
+    margin-right: 5px
+}
+.model_form .checkbox_wrapper label {
+    float:left;
+    margin-top: -2.5px;
+}
+
+.model_form textarea{
+    float:left;
+    width:228px;
+    height: 88px;
+    box-shadow: none;
+    background: #FFF;
+    border: 1px solid #AAA;
+    width: 56%;
+    float:left;
+    margin-right:5px;
+}
+.model_form div:last-child input:first-child{
+    margin-top: 10px;
+    font-size: 14px;
+    margin-left: 32.5%;
+    margin-right: 5px
+}
+.atype_dialog .loading_sprite {
+    top: 12%;
+    left: 30%;
+}
+.atype_dialog .loading_sprite span{
+    width: 400px;
+    left: -125px;
+    font-size: 20px;
+    top: 150px;
+}

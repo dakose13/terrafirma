@@ -1,0 +1,26 @@
+h2{
+    font-size: 18px;
+    line-height: 21px;
+}
+
+table.regular-table tr td:first-child {
+    font-family: MyriadPro-Bold;
+    font-size: 18px;
+    line-height: 21px;
+}
+
+.appointments-body {
+    padding: 14px 0px 24px 0px;
+}
+
+.more-about-appointments {
+    margin-top: 18px;
+}
+
+h2.about-appointments-header {
+    margin-top: 18px;
+}
+ 
+p.about-appointments-body {
+    margin-top: 21px;
+}

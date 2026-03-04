@@ -1,0 +1,70 @@
+table.regular-table {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 18px;
+}
+
+table.regular-table tr.even {
+    background: #FAF8F7; 
+}
+
+table.regular-table tr.odd {
+    background: #FFFFFF;
+}
+
+table.regular-table tr th {
+    padding: 0px;
+    height: 31px;
+    vertical-align: middle;
+}
+
+table.regular-table tr td:last-child, table.regular-table tr th:last-child {
+    width: 146px;
+}
+
+.past-appointments table.regular-table{
+    margin-bottom:20px;
+}
+
+h1 {
+    font-size: 18px;
+    line-height: 21px;
+}
+
+div.next-appointment {
+    overflow: hidden;
+}
+
+span.next-appointment {
+    font-size: 30px;
+    line-height: 36px;
+    font-family: MyriadPro-Bold;
+    margin-top: 7px;
+}
+
+div.upcoming-appointments {
+    margin-top: 50px;
+}
+
+div.past-appointments {
+    margin-top: 60px;
+}
+
+span.cancel-resched {
+    margin-top: 15px;
+}
+
+div.next-appointment span {
+    display: block;
+}   
+
+div.next-appointment .seafoam-button-wrapper{
+    display:block;
+    margin-top: 32px;
+}
+
+.see-all {
+    font-size: 12px;
+    line-height: 15px;
+}
+

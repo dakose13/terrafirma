@@ -1,0 +1,264 @@
+h2 {
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+ul.form-list {
+    margin-top: 12px;
+}
+
+input[type=radio]{
+    margin-right: 5px;
+}
+
+li.radio-input label~label {
+    margin-right: 20px;
+    margin-top: 4px;
+}
+
+section.dotted-border-top {
+    margin-top: 20px;
+    border-top: 2px dotted #72A493;
+}
+
+span.step-number {
+    display: block;
+}
+
+span.fields-required {
+    display: block;
+    font-style: italic;
+    font-size: 14px;
+    color: #E4701F;
+    margin-top: 15px;
+}
+
+img.captcha {
+    position: absolute;
+    margin-bottom: -10px;
+    display: inline
+}
+
+li.captcha {
+    overflow: hidden;
+    margin-left: -2px;
+    margin-right: -2px;
+    padding: 0px 2px 0px 2px;
+}
+
+li.captcha div {
+    position: relative;
+    margin-top: 4px;
+}
+
+li.captcha input[type=text]{
+    margin: 0px 0px 0px 25%;
+    width: 73%;
+}
+
+li.city {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+    width: 183px;
+}
+
+li.state {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px
+}
+
+li.zipcode {
+    display: inline-block;
+    vertical-align: top;
+    width: 135px;
+}
+
+li.alcohol-number {
+    width: 50%;
+    display: inline-block;
+}
+
+li.alcohol-number label{
+    margin-right: -70%;
+}
+
+li.alcohol-interval {
+    display: inline-block;
+}
+
+li.alcohol-interval label:first-child{
+    margin: 0px 10px 0px 10px;
+}
+
+#content-body .seafoam-button-wrapper {
+    float: right;
+}
+
+#content-body .cancel {
+    height: 23px;
+    float: right;
+    padding: 10px 40px 0px 0px;
+}
+
+section.step-3 p{
+    width: 48%;
+    margin-top: 20px;
+}
+
+.med-gender {
+    display: none;
+}
+
+.continue-button {
+    overflow: hidden;
+    text-align: right;
+}
+
+.step1-button {
+    display: none;
+}
+
+#new-patient-form {
+    display: inline-block;
+    width: 100%;
+}
+
+.float-left-wrapper {
+    margin: -2px;
+    padding: 2px;
+}
+
+.select-wrp {
+    height: 33px;
+    display: inline-block
+}
+
+.select-bg {
+    height: 23px;
+    display: block;
+    padding: 8px 0px 0px 10px;
+    -pie-background: linear-gradient(#FFFFFF,#EBEBE9);
+    background: -webkit-linear-gradient(#FFFFFF,#EBEBE9);
+    background: -moz-linear-gradient(#FFFFFF,#EBEBE9);
+    background: -o-linear-gradient(#FFFFFF,#EBEBE9);
+    background: -ms-linear-gradient(#FFFFFF,#EBEBE9);
+    background: linear-gradient(#FFFFFF,#EBEBE9);
+    border: 1px solid #D4D5CF;
+    border-radius: 2px;
+	-moz-border-radius: 2px;
+	-webkit-border-radius: 2px;
+    -khtml-border-radius: 2px;
+    behavior: url('/static/PIE.htc');
+    position: relative;
+}
+
+.select-btn{
+    height: 33px;
+    display: block;
+    margin-top: -33px;
+    background-image: url('../images/buttons/button-dropdown.png');
+    background-repeat: no-repeat;
+    background-position: right;
+    position: relative;
+}
+
+select.designed {
+    margin-top: -33px;
+    opacity: 0;
+    filter: alpha(opacity=0);
+    z-index: 5;
+    display: block;
+    position: relative;
+}
+
+.radio-wrap {
+    width: 18px;
+    height: 18px;
+    margin-bottom: -3px;
+    background-image: url('../images/buttons/radio.png');
+    display: inline-block;
+}
+
+.radio-wrap.radio-checked {
+    background-image: url('../images/buttons/radio-checked.png');
+}
+
+.designed-radio-label {
+    display: inline-block;
+    height: 15px;
+    vertical-align: middle;
+    padding-bottom: 3px;
+}
+
+input[type=radio].designed {
+    width: 18px;
+    height: 18px;
+    margin: 0px;
+    opacity: 0;
+    filter: alpha(opacity=0);
+    z-index: 5;
+    display: block;
+    position: relative;
+}
+
+#id_gender , #id_birthday_month, #id_birthday_day, #id_birthday_year {
+    width: 133px;
+}
+
+#id_birthday_month, #id_birthday_day {
+    margin-right: 7px;
+}
+
+#id_history-social_school, #id_history-social_support {
+    width: 100%;
+} 
+
+#id_history-social_school{
+    width: 250px;
+}
+
+#id_state {
+    width: 75px;
+}
+
+#id_ref-referrer{
+    width: 225px;
+}
+
+#id_ec-relation {
+    width: 215px;
+}
+
+#reminder {
+    margin: 10px 0px;
+}
+
+.appointment-types {
+    margin: 0px 100px;
+    width: 600px
+}
+
+.appointment-types tr {
+    height: 20px;
+    width: 500px;
+}
+
+.appointment-types td{
+    width: 200px;
+    
+}
+
+.appointment-types td.appointment-type-name {
+    background-repeat: no-repeat;
+    background-position: center left;
+    background-image: url("../images/icons/bullet.png");
+    padding: 4px 0px 4px 30px;
+    vertical-align: middle;
+    width: 270px;
+}
+.appointment-types td.appointment-type-details {
+    font-weight:  bold;
+    width: 100px;
+}

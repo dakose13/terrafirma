@@ -1,0 +1,20 @@
+#left-panel {
+    width: 400px;
+    float: left;
+}
+
+#right-panel {
+    padding: 10px;
+    border-left: 1px solid #000000;
+    width: 300px;
+    float: left;
+}
+
+#conflict-div {
+    background-color: #FFFF00;
+}
+
+#schedule-calendar{
+    width: 100%;
+}
+

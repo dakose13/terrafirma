@@ -1,0 +1,37 @@
+.float-left-wrapper {
+    margin: 0px -1px 0px -1px;
+    padding: 0px 1px 0px 1px;
+}
+
+.left-half {
+    border-right: 2px #72A493 dotted;
+    margin-right: -2px;
+}
+
+div.forgot-login {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+div.submit {
+    text-align: right;
+    overflow: hidden;
+}
+
+div.login-cancel {
+    height: 23px;
+    float: right;
+    padding: 10px 40px 0px 0px;
+}
+
+div.submit div.seafoam-button-wrapper {
+    float: right;
+}
+
+.login-margin {
+    margin-top: 14px;
+}
+
+.create-account-button {
+    margin-top: 128px;
+}
